@@ -1,0 +1,23 @@
+{
+  "direct_read": {
+    "action": "read",
+    "action_id": "fixture-direct-read",
+    "args_hash": "ee88af6e4a3d1070abe99e5be439207749388584cb7b70e1cbd04211bdd71b60",
+    "args_hash_alg": "idio-use-receipt-params-sha256",
+    "executor_actor_id": "agent_fixture_governed_transfer",
+    "seat": "agent_fixture_governed_transfer"
+  },
+  "evaluation_times": {
+    "after_revocation": "2026-12-01T15:11:00Z",
+    "before_revocation": "2026-12-01T15:07:00Z",
+    "stale": "2026-12-01T17:00:00Z"
+  },
+  "held_transfer": {
+    "action": "transfer",
+    "action_id": "fixture-held-transfer",
+    "args_hash": "31ef05a63927a64567d5ad202ec0e361f7efab0378642525b9384d531b85cc92",
+    "args_hash_alg": "ae-canonical-json-sha256",
+    "executor_actor_id": "agent_fixture_governed_transfer",
+    "seat": "agent_fixture_governed_transfer"
+  }
+}

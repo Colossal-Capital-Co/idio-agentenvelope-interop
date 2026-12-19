@@ -1,0 +1,24 @@
+{
+  "name": "idio-agentenvelope-interop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline AgentEnvelope workflow-legitimacy evidence evaluation harness",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Colossal-Capital-Co/idio-agentenvelope-interop.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/vectors.test.js",
+    "evaluate": "node src/cli.js"
+  },
+  "dependencies": {
+    "agent-envelope-sdk": "1.4.9",
+    "@noble/curves": "1.9.7",
+    "@noble/hashes": "1.8.0"
+  }
+}

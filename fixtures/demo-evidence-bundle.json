@@ -1,0 +1,655 @@
+{
+  "type": "idio.agentenvelope.evidenceBundle",
+  "version": 1,
+  "profile_id": "idio.workflow-governance",
+  "profile_version": 1,
+  "bundle_id": "ae-bundle-7633a632644dc9f8",
+  "entity_id": "cc_agentenvelope_demo_fixture",
+  "created_at": "2026-12-01T15:20:00Z",
+  "selection": {
+    "entity_id": "cc_agentenvelope_demo_fixture"
+  },
+  "bridge": {
+    "actor_id": "idio.legitimacy-bridge",
+    "signer_address": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc",
+    "endorsement": {
+      "type": "idio.agentenvelope.bridgeEndorsement",
+      "version": 1,
+      "profile_id": "idio.workflow-governance",
+      "profile_version": 1,
+      "bridge_actor_id": "idio.legitimacy-bridge",
+      "bridge_signer_address": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc",
+      "key_scope": "instance",
+      "endorsed_at": "2026-12-01T15:20:00Z",
+      "attestation_key_id": "XBKSIGXrUaiGZ1nkZFq1BfW8wsNIZdmC0OUF+ofIc4M=",
+      "signature": {
+        "alg": "Ed25519",
+        "key_id": "XBKSIGXrUaiGZ1nkZFq1BfW8wsNIZdmC0OUF+ofIc4M=",
+        "value": "5O+VtQjBxQzBwNn7+EnRfi8INkD9etb4MoUx0xPeX9dfj1BZ2MpX0NH8mRJ56FmfL+OtT2o2XEXgBK4ikAt0BQ=="
+      }
+    }
+  },
+  "attestation_keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "kid": "XBKSIGXrUaiGZ1nkZFq1BfW8wsNIZdmC0OUF+ofIc4M=",
+      "x": "XBKSIGXrUaiGZ1nkZFq1BfW8wsNIZdmC0OUF-ofIc4M",
+      "use": "sig",
+      "alg": "Ed25519"
+    }
+  ],
+  "head_checkpoint": {
+    "id": "69121a72-a952-49ec-b553-d7e505ae4360",
+    "entity_id": "cc_agentenvelope_demo_fixture",
+    "tip_seq": 5,
+    "tip_hash": "cf36fbad7ce3924764b8b48d21a1a330b631df5eb9f700d021a8a2a54c50025a",
+    "chain_rows": 5,
+    "signed_at": "2026-12-01T15:15:00Z",
+    "key_id": "XBKSIGXrUaiGZ1nkZFq1BfW8wsNIZdmC0OUF+ofIc4M=",
+    "signature": "C9I83LneAmVmy9/2e+VWxyKwcIRexbUUGyEAW6QmiqfgQ0QfSe+bWYCXaiImoVzlVeesqmpX8Kbq7MRLPspRAA==",
+    "purpose": "manual"
+  },
+  "source_rows": [
+    {
+      "id": "a2d1a04d-64ee-4a78-af08-cd3d6b2d5386",
+      "ts": "2026-12-01T15:00:00Z",
+      "event_type": "envelope.check",
+      "outcome": "allow",
+      "code": "envelope.allow",
+      "actor_user_id": null,
+      "agent_subject_id": "agent_fixture_governed_transfer",
+      "org_id": null,
+      "cc_entity_id": "cc_agentenvelope_demo_fixture",
+      "scope_id": null,
+      "tool_id": null,
+      "tool_family": null,
+      "action": "read",
+      "catalog_id": null,
+      "persona": null,
+      "reason": "",
+      "metadata": {
+        "preset": "demo-governed",
+        "source": "fixture"
+      },
+      "chain_seq": 1,
+      "entry_hash": "e642ff1ee20e66d9e50ac9a253a64176dbe369e5ac8c04165e047dd14f49ead1",
+      "chain_key": "cc_agentenvelope_demo_fixture"
+    },
+    {
+      "id": "69876a59-ae97-4fee-b2e6-d5e0aa3b882d",
+      "ts": "2026-12-01T15:01:00Z",
+      "event_type": "envelope.check",
+      "outcome": "deny",
+      "code": "envelope.approval_required",
+      "actor_user_id": null,
+      "agent_subject_id": "agent_fixture_governed_transfer",
+      "org_id": null,
+      "cc_entity_id": "cc_agentenvelope_demo_fixture",
+      "scope_id": null,
+      "tool_id": null,
+      "tool_family": null,
+      "action": "transfer",
+      "catalog_id": null,
+      "persona": null,
+      "reason": "",
+      "metadata": {
+        "preset": "demo-governed",
+        "source": "fixture",
+        "approval_id": "64000000-0000-0000-0000-0000000000a1"
+      },
+      "chain_seq": 2,
+      "entry_hash": "c0ece5b908ef297408b5e82573f4688d1dca5b25154368c10f5967c5a5568383",
+      "chain_key": "cc_agentenvelope_demo_fixture"
+    },
+    {
+      "id": "1a247dcc-c5d6-4f26-b225-6f92f5870499",
+      "ts": "2026-12-01T15:03:00Z",
+      "event_type": "approval.decision",
+      "outcome": "allow",
+      "code": "approval.approved",
+      "actor_user_id": "64000000-0000-0000-0000-000000000001",
+      "agent_subject_id": "agent_fixture_governed_transfer",
+      "org_id": null,
+      "cc_entity_id": "cc_agentenvelope_demo_fixture",
+      "scope_id": null,
+      "tool_id": null,
+      "tool_family": null,
+      "action": "transfer",
+      "catalog_id": null,
+      "persona": null,
+      "reason": "",
+      "metadata": {
+        "decision": "approved",
+        "approval_id": "64000000-0000-0000-0000-0000000000a1",
+        "approver_org_role": "owner",
+        "approver_authority": "org_role"
+      },
+      "chain_seq": 3,
+      "entry_hash": "3c5c74c328057f9776969b7a690303910e1c889487b00db58f4304d80645dd9f",
+      "chain_key": "cc_agentenvelope_demo_fixture"
+    },
+    {
+      "id": "2e2d4a7c-9bf2-4ae6-a1cd-7ff29b228180",
+      "ts": "2026-12-01T15:04:00Z",
+      "event_type": "envelope.check",
+      "outcome": "allow",
+      "code": "envelope.allow",
+      "actor_user_id": null,
+      "agent_subject_id": "agent_fixture_governed_transfer",
+      "org_id": null,
+      "cc_entity_id": "cc_agentenvelope_demo_fixture",
+      "scope_id": null,
+      "tool_id": null,
+      "tool_family": null,
+      "action": "transfer",
+      "catalog_id": null,
+      "persona": null,
+      "reason": "",
+      "metadata": {
+        "preset": "demo-governed",
+        "source": "fixture",
+        "approval_id": "64000000-0000-0000-0000-0000000000a1"
+      },
+      "chain_seq": 4,
+      "entry_hash": "c16f3dd674742b5257cabcd566ad0ea98d659304a5400eec16c52fb6b8d77a29",
+      "chain_key": "cc_agentenvelope_demo_fixture"
+    },
+    {
+      "id": "ce9ae987-b603-4eab-ab18-98d2050abccd",
+      "ts": "2026-12-01T15:10:00Z",
+      "event_type": "seat.revoke",
+      "outcome": "deny",
+      "code": "seat.revoked",
+      "actor_user_id": null,
+      "agent_subject_id": "agent_fixture_governed_transfer",
+      "org_id": null,
+      "cc_entity_id": "cc_agentenvelope_demo_fixture",
+      "scope_id": null,
+      "tool_id": null,
+      "tool_family": null,
+      "action": null,
+      "catalog_id": null,
+      "persona": null,
+      "reason": "",
+      "metadata": {
+        "agent_subject_id": "agent_fixture_governed_transfer"
+      },
+      "chain_seq": 5,
+      "entry_hash": "cf36fbad7ce3924764b8b48d21a1a330b631df5eb9f700d021a8a2a54c50025a",
+      "chain_key": "cc_agentenvelope_demo_fixture"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "agentenvelope.evidenceStatement",
+      "version": 1,
+      "evidenceId": "ae-evidence-286fd22bf921c515",
+      "producer": {
+        "actorId": "idio.legitimacy-bridge",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc"
+      },
+      "evidenceKind": "chain.checkpoint",
+      "subject": "cc_agentenvelope_demo_fixture",
+      "claims": [
+        {
+          "name": "chain_rows",
+          "value": 5
+        },
+        {
+          "name": "checkpoint_id",
+          "value": "69121a72-a952-49ec-b553-d7e505ae4360"
+        },
+        {
+          "name": "entity_id",
+          "value": "cc_agentenvelope_demo_fixture"
+        },
+        {
+          "name": "key_id",
+          "value": "XBKSIGXrUaiGZ1nkZFq1BfW8wsNIZdmC0OUF+ofIc4M="
+        },
+        {
+          "name": "purpose",
+          "value": "manual"
+        },
+        {
+          "name": "source_producer",
+          "value": "idio.attestation-service"
+        },
+        {
+          "name": "tip_hash",
+          "value": "cf36fbad7ce3924764b8b48d21a1a330b631df5eb9f700d021a8a2a54c50025a"
+        },
+        {
+          "name": "tip_seq",
+          "value": 5
+        }
+      ],
+      "observedAt": "2026-12-01T15:15:00Z",
+      "signature": {
+        "alg": "secp256k1-keccak256",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc",
+        "value": "0xd7381a277cabace4901dcd3bf6c8f9562c822100d3739c1b36e1cdd9594ecc637444f082f56a690b0a5cb61481d82a8b8caef7f186cc0c7592931e03629a9f641b"
+      }
+    },
+    {
+      "type": "agentenvelope.evidenceStatement",
+      "version": 1,
+      "evidenceId": "ae-evidence-61bee027c5052e39",
+      "producer": {
+        "actorId": "idio.legitimacy-bridge",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc"
+      },
+      "evidenceKind": "policy.decision",
+      "subject": "agent_fixture_governed_transfer",
+      "claims": [
+        {
+          "name": "action",
+          "value": "read"
+        },
+        {
+          "name": "args_hash",
+          "value": "ee88af6e4a3d1070abe99e5be439207749388584cb7b70e1cbd04211bdd71b60"
+        },
+        {
+          "name": "args_hash_alg",
+          "value": "idio-use-receipt-params-sha256"
+        },
+        {
+          "name": "args_hash_source",
+          "value": "use_receipt.request_hash"
+        },
+        {
+          "name": "checkpoint_id",
+          "value": "69121a72-a952-49ec-b553-d7e505ae4360"
+        },
+        {
+          "name": "checkpoint_tip_seq",
+          "value": 5
+        },
+        {
+          "name": "decision_code",
+          "value": "envelope.allow"
+        },
+        {
+          "name": "decision_outcome",
+          "value": "allow"
+        },
+        {
+          "name": "entity_id",
+          "value": "cc_agentenvelope_demo_fixture"
+        },
+        {
+          "name": "policy_version_digest",
+          "value": "7fe27baa2c9c3c308ae74cd36bcbdca616bc7b839e624aa0aaeb091fa6756041"
+        },
+        {
+          "name": "seat",
+          "value": "agent_fixture_governed_transfer"
+        },
+        {
+          "name": "source_chain_seq",
+          "value": 1
+        },
+        {
+          "name": "source_entry_hash",
+          "value": "e642ff1ee20e66d9e50ac9a253a64176dbe369e5ac8c04165e047dd14f49ead1"
+        },
+        {
+          "name": "source_event_type",
+          "value": "envelope.check"
+        },
+        {
+          "name": "source_producer",
+          "value": "idio.policy-engine"
+        },
+        {
+          "name": "source_row_id",
+          "value": "a2d1a04d-64ee-4a78-af08-cd3d6b2d5386"
+        }
+      ],
+      "observedAt": "2026-12-01T15:00:00Z",
+      "signature": {
+        "alg": "secp256k1-keccak256",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc",
+        "value": "0x4ea53faab9f1deb33b0333fd44441fb996a20a1fbed9a49c4a603ead6c04a3205672c7aa7c45cb76852ce97f7a26f8578a0da56a1418864d0faee60b8166aa691c"
+      }
+    },
+    {
+      "type": "agentenvelope.evidenceStatement",
+      "version": 1,
+      "evidenceId": "ae-evidence-38ee297ed3f4a6cb",
+      "producer": {
+        "actorId": "idio.legitimacy-bridge",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc"
+      },
+      "evidenceKind": "policy.decision",
+      "subject": "agent_fixture_governed_transfer",
+      "claims": [
+        {
+          "name": "action",
+          "value": "transfer"
+        },
+        {
+          "name": "approval_id",
+          "value": "64000000-0000-0000-0000-0000000000a1"
+        },
+        {
+          "name": "args_hash",
+          "value": "31ef05a63927a64567d5ad202ec0e361f7efab0378642525b9384d531b85cc92"
+        },
+        {
+          "name": "args_hash_alg",
+          "value": "ae-canonical-json-sha256"
+        },
+        {
+          "name": "args_hash_source",
+          "value": "approval.binding"
+        },
+        {
+          "name": "checkpoint_id",
+          "value": "69121a72-a952-49ec-b553-d7e505ae4360"
+        },
+        {
+          "name": "checkpoint_tip_seq",
+          "value": 5
+        },
+        {
+          "name": "decision_code",
+          "value": "envelope.approval_required"
+        },
+        {
+          "name": "decision_outcome",
+          "value": "hold"
+        },
+        {
+          "name": "entity_id",
+          "value": "cc_agentenvelope_demo_fixture"
+        },
+        {
+          "name": "policy_version_digest",
+          "value": "7fe27baa2c9c3c308ae74cd36bcbdca616bc7b839e624aa0aaeb091fa6756041"
+        },
+        {
+          "name": "seat",
+          "value": "agent_fixture_governed_transfer"
+        },
+        {
+          "name": "source_chain_seq",
+          "value": 2
+        },
+        {
+          "name": "source_entry_hash",
+          "value": "c0ece5b908ef297408b5e82573f4688d1dca5b25154368c10f5967c5a5568383"
+        },
+        {
+          "name": "source_event_type",
+          "value": "envelope.check"
+        },
+        {
+          "name": "source_producer",
+          "value": "idio.policy-engine"
+        },
+        {
+          "name": "source_row_id",
+          "value": "69876a59-ae97-4fee-b2e6-d5e0aa3b882d"
+        }
+      ],
+      "observedAt": "2026-12-01T15:01:00Z",
+      "signature": {
+        "alg": "secp256k1-keccak256",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc",
+        "value": "0xd8e4b5bae48cefcdb08ae976ac173d78d92593a552944e04b45289743967768e0d311ae222b0aa3fddd84c8da098dee123b15d1d25148dd95be1116d7aa7aa561c"
+      }
+    },
+    {
+      "type": "agentenvelope.evidenceStatement",
+      "version": 1,
+      "evidenceId": "ae-evidence-377e9a0db9a93f1d",
+      "producer": {
+        "actorId": "idio.legitimacy-bridge",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc"
+      },
+      "evidenceKind": "approval.decision",
+      "subject": "agent_fixture_governed_transfer",
+      "claims": [
+        {
+          "name": "action",
+          "value": "transfer"
+        },
+        {
+          "name": "approval_id",
+          "value": "64000000-0000-0000-0000-0000000000a1"
+        },
+        {
+          "name": "approval_status",
+          "value": "consumed"
+        },
+        {
+          "name": "approver_authority",
+          "value": "org_role"
+        },
+        {
+          "name": "approver_pairwise_id",
+          "value": "d1b5a2461574dcf53bf3c280b64447fafde9091804fa0d5a8e70d0c4594eda4a"
+        },
+        {
+          "name": "approver_role",
+          "value": "owner"
+        },
+        {
+          "name": "args_hash",
+          "value": "31ef05a63927a64567d5ad202ec0e361f7efab0378642525b9384d531b85cc92"
+        },
+        {
+          "name": "args_hash_alg",
+          "value": "ae-canonical-json-sha256"
+        },
+        {
+          "name": "checkpoint_id",
+          "value": "69121a72-a952-49ec-b553-d7e505ae4360"
+        },
+        {
+          "name": "checkpoint_tip_seq",
+          "value": 5
+        },
+        {
+          "name": "decision",
+          "value": "approved"
+        },
+        {
+          "name": "entity_id",
+          "value": "cc_agentenvelope_demo_fixture"
+        },
+        {
+          "name": "expires_at",
+          "value": "2026-12-02T15:00:00Z"
+        },
+        {
+          "name": "seat",
+          "value": "agent_fixture_governed_transfer"
+        },
+        {
+          "name": "single_use",
+          "value": true
+        },
+        {
+          "name": "source_chain_seq",
+          "value": 3
+        },
+        {
+          "name": "source_entry_hash",
+          "value": "3c5c74c328057f9776969b7a690303910e1c889487b00db58f4304d80645dd9f"
+        },
+        {
+          "name": "source_event_type",
+          "value": "approval.decision"
+        },
+        {
+          "name": "source_producer",
+          "value": "idio.approval-service"
+        },
+        {
+          "name": "source_row_id",
+          "value": "1a247dcc-c5d6-4f26-b225-6f92f5870499"
+        }
+      ],
+      "observedAt": "2026-12-01T15:03:00Z",
+      "signature": {
+        "alg": "secp256k1-keccak256",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc",
+        "value": "0xe91680844c24455811aed4d403d347f7b950643966a9704e09e29c2b708692f40b82530d5fa65162289b94b43d1ae0fa737f90175cf99904a4d00137f775a1311c"
+      }
+    },
+    {
+      "type": "agentenvelope.evidenceStatement",
+      "version": 1,
+      "evidenceId": "ae-evidence-3eac2c9ece368470",
+      "producer": {
+        "actorId": "idio.legitimacy-bridge",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc"
+      },
+      "evidenceKind": "policy.decision",
+      "subject": "agent_fixture_governed_transfer",
+      "claims": [
+        {
+          "name": "action",
+          "value": "transfer"
+        },
+        {
+          "name": "approval_id",
+          "value": "64000000-0000-0000-0000-0000000000a1"
+        },
+        {
+          "name": "args_hash",
+          "value": "31ef05a63927a64567d5ad202ec0e361f7efab0378642525b9384d531b85cc92"
+        },
+        {
+          "name": "args_hash_alg",
+          "value": "ae-canonical-json-sha256"
+        },
+        {
+          "name": "args_hash_source",
+          "value": "approval.binding"
+        },
+        {
+          "name": "checkpoint_id",
+          "value": "69121a72-a952-49ec-b553-d7e505ae4360"
+        },
+        {
+          "name": "checkpoint_tip_seq",
+          "value": 5
+        },
+        {
+          "name": "decision_code",
+          "value": "envelope.allow"
+        },
+        {
+          "name": "decision_outcome",
+          "value": "allow"
+        },
+        {
+          "name": "entity_id",
+          "value": "cc_agentenvelope_demo_fixture"
+        },
+        {
+          "name": "policy_version_digest",
+          "value": "7fe27baa2c9c3c308ae74cd36bcbdca616bc7b839e624aa0aaeb091fa6756041"
+        },
+        {
+          "name": "seat",
+          "value": "agent_fixture_governed_transfer"
+        },
+        {
+          "name": "source_chain_seq",
+          "value": 4
+        },
+        {
+          "name": "source_entry_hash",
+          "value": "c16f3dd674742b5257cabcd566ad0ea98d659304a5400eec16c52fb6b8d77a29"
+        },
+        {
+          "name": "source_event_type",
+          "value": "envelope.check"
+        },
+        {
+          "name": "source_producer",
+          "value": "idio.policy-engine"
+        },
+        {
+          "name": "source_row_id",
+          "value": "2e2d4a7c-9bf2-4ae6-a1cd-7ff29b228180"
+        }
+      ],
+      "observedAt": "2026-12-01T15:04:00Z",
+      "signature": {
+        "alg": "secp256k1-keccak256",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc",
+        "value": "0x28e9ab0f3feaee0a285c8568081bdd4dffb0c4b76f9216fdc3d4c01646d575541c4ac9701f5388670cb67cc186134659ecc0560c946ce7bd14015d5956d231cf1c"
+      }
+    },
+    {
+      "type": "agentenvelope.evidenceStatement",
+      "version": 1,
+      "evidenceId": "ae-evidence-b542d13346893632",
+      "producer": {
+        "actorId": "idio.legitimacy-bridge",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc"
+      },
+      "evidenceKind": "seat.revocation",
+      "subject": "agent_fixture_governed_transfer",
+      "claims": [
+        {
+          "name": "checkpoint_id",
+          "value": "69121a72-a952-49ec-b553-d7e505ae4360"
+        },
+        {
+          "name": "checkpoint_tip_seq",
+          "value": 5
+        },
+        {
+          "name": "entity_id",
+          "value": "cc_agentenvelope_demo_fixture"
+        },
+        {
+          "name": "revocation_state",
+          "value": "revoked"
+        },
+        {
+          "name": "revoked",
+          "value": true
+        },
+        {
+          "name": "seat",
+          "value": "agent_fixture_governed_transfer"
+        },
+        {
+          "name": "source_chain_seq",
+          "value": 5
+        },
+        {
+          "name": "source_entry_hash",
+          "value": "cf36fbad7ce3924764b8b48d21a1a330b631df5eb9f700d021a8a2a54c50025a"
+        },
+        {
+          "name": "source_event_type",
+          "value": "seat.revoke"
+        },
+        {
+          "name": "source_producer",
+          "value": "idio.revocation-surface"
+        },
+        {
+          "name": "source_row_id",
+          "value": "ce9ae987-b603-4eab-ab18-98d2050abccd"
+        }
+      ],
+      "observedAt": "2026-12-01T15:10:00Z",
+      "signature": {
+        "alg": "secp256k1-keccak256",
+        "signerAddress": "0x12d2ad73ae1f5c9cb672223f7e66f1db98c9cddc",
+        "value": "0xb5f5bc1cd7d64f5b86dfbe7504b0df108b719516540d3ae9b7d74106c4bcda44311448208bce826aa7cf48ee3eab32c823fc7cdfd17cb02e232255bdb30f9c021c"
+      }
+    }
+  ]
+}

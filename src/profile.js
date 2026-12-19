@@ -1,0 +1,32 @@
+export const workflowGovernanceProfile = Object.freeze({
+  id: 'idio.workflow-governance',
+  version: 1,
+  ttlSeconds: Object.freeze({
+    policyDecision: 3600,
+    approvalDecision: 3600,
+    seatRevocationStatus: 300,
+  }),
+  trustedSourceProducers: Object.freeze({
+    'policy.decision': 'idio.policy-engine',
+    'approval.decision': 'idio.approval-service',
+    'seat.revocation': 'idio.revocation-surface',
+    'chain.checkpoint': 'idio.attestation-service',
+  }),
+  reasonCodes: Object.freeze([
+    'decision.allowed',
+    'decision.denied',
+    'decision.held',
+    'approval.absent',
+    'approval.granted',
+    'approval.args_mismatch',
+    'approval.expired',
+    'seat.revoked',
+    'evidence.stale',
+    'evidence.not_independent',
+    'evidence.untrusted_producer',
+    'chain.broken',
+    'policy.unknown_version',
+    'state.suspended',
+    'state.current',
+  ]),
+});
